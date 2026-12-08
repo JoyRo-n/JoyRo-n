@@ -1,0 +1,65 @@
+<svg width="900" height="150" viewBox="0 0 900 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="150" rx="16" fill="#231F20" stroke="#4A403D" stroke-width="2" />
+
+  
+  
+  <rect x="35" y="26" width="128" height="40" rx="8" fill="#2E2826" stroke="#F2CC8F" stroke-width="1.5" />
+  <circle cx="55" cy="46" r="5" fill="#F2CC8F" />
+  <text x="106" y="51" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">PYTHON</text>
+
+  
+  <rect x="175" y="26" width="128" height="40" rx="8" fill="#2E2826" stroke="#E07A5F" stroke-width="1.5" />
+  <circle cx="195" cy="46" r="5" fill="#E07A5F" />
+  <text x="246" y="51" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">LARAVEL</text>
+
+  
+  <rect x="315" y="26" width="118" height="40" rx="8" fill="#2E2826" stroke="#81B29A" stroke-width="1.5" />
+  <circle cx="335" cy="46" r="5" fill="#81B29A" />
+  <text x="380" y="51" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">C++</text>
+
+  
+  <rect x="445" y="26" width="118" height="40" rx="8" fill="#2E2826" stroke="#F2CC8F" stroke-width="1.5" />
+  <circle cx="465" cy="46" r="5" fill="#F2CC8F" />
+  <text x="510" y="51" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">JAVA</text>
+
+  
+  <rect x="575" y="26" width="118" height="40" rx="8" fill="#2E2826" stroke="#81B29A" stroke-width="1.5" />
+  <circle cx="595" cy="46" r="5" fill="#81B29A" />
+  <text x="640" y="51" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">SQL</text>
+
+  
+  <rect x="705" y="26" width="160" height="40" rx="8" fill="#2E2826" stroke="#61DAFB" stroke-width="1.5" />
+  <circle cx="725" cy="46" r="5" fill="#61DAFB" />
+  <text x="792" y="51" fill="#F4F1DE" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">REACT (LEARNING)</text>
+
+  
+  
+  <rect x="35" y="84" width="105" height="40" rx="8" fill="#2E2826" stroke="#E07A5F" stroke-width="1.5" />
+  <circle cx="53" cy="104" r="5" fill="#E07A5F" />
+  <text x="94" y="109" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">GIT</text>
+
+  
+  <rect x="152" y="84" width="115" height="40" rx="8" fill="#2E2826" stroke="#F2CC8F" stroke-width="1.5" />
+  <circle cx="170" cy="104" r="5" fill="#F2CC8F" />
+  <text x="216" y="109" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">LINUX</text>
+
+  
+  <rect x="279" y="84" width="165" height="40" rx="8" fill="#2E2826" stroke="#81B29A" stroke-width="1.5" />
+  <circle cx="297" cy="104" r="5" fill="#81B29A" />
+  <text x="368" y="109" fill="#F4F1DE" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">ANDROID STUDIO</text>
+
+  
+  <rect x="456" y="84" width="145" height="40" rx="8" fill="#2E2826" stroke="#F2CC8F" stroke-width="1.5" />
+  <circle cx="474" cy="104" r="5" fill="#F2CC8F" />
+  <text x="535" y="109" fill="#F4F1DE" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle">BEEKEEPER</text>
+
+  
+  <rect x="613" y="84" width="120" height="40" rx="8" fill="#2E2826" stroke="#E07A5F" stroke-width="1.5" />
+  <circle cx="631" cy="104" r="5" fill="#E07A5F" />
+  <text x="680" y="109" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">FIGMA</text>
+
+  
+  <rect x="745" y="84" width="120" height="40" rx="8" fill="#2E2826" stroke="#81B29A" stroke-width="1.5" />
+  <circle cx="763" cy="104" r="5" fill="#81B29A" />
+  <text x="812" y="109" fill="#F4F1DE" font-family="monospace" font-size="13" font-weight="bold" text-anchor="middle">CANVA</text>
+</svg>
