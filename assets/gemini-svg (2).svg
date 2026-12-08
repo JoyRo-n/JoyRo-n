@@ -1,0 +1,18 @@
+<svg width="900" height="170" viewBox="0 0 900 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="170" rx="16" fill="#2A2423" stroke="#4A403D" stroke-width="2" />
+  
+  
+  <text x="40" y="42" fill="#E07A5F" font-family="monospace" font-size="12" letter-spacing="1.5">// CORE PHILOSOPHY</text>
+  <text x="40" y="78" fill="#F4F1DE" font-family="Georgia, serif" font-size="24" font-weight="bold">Code × Data × Human-Centered Design</text>
+  <text x="40" y="106" fill="#C9BEB9" font-family="monospace" font-size="13">Building efficient systems backed by clean data and thoughtful UI/UX.</text>
+  <text x="40" y="138" fill="#81B29A" font-family="monospace" font-size="12">♫ Now Playing: Lo-Fi Study Beats  |  ☕ Espresso Count: ∞</text>
+
+  
+  <g transform="translate(650, 35)">
+    <rect width="210" height="100" rx="10" fill="#231F20" stroke="#3D3532" />
+    <path d="M15 65 Q 40 20, 65 55 T 115 50 T 165 40 T 195 55" stroke="#E07A5F" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M15 72 Q 45 45, 75 68 T 135 60 T 195 70" stroke="#81B29A" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8" />
+    <circle cx="165" cy="40" r="4" fill="#F2CC8F" />
+    <text x="105" y="90" fill="#B8ADA8" font-family="monospace" font-size="10" text-anchor="middle">EFFICIENCY_INDEX.DAT</text>
+  </g>
+</svg>

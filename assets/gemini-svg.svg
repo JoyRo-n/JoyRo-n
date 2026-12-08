@@ -1,0 +1,57 @@
+<svg width="900" height="260" viewBox="0 0 900 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#231F20" />
+      <stop offset="100%" stop-color="#2E2826" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E07A5F" />
+      <stop offset="50%" stop-color="#F2CC8F" />
+      <stop offset="100%" stop-color="#81B29A" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="900" height="260" rx="16" fill="url(#bgGrad)" stroke="#4A403D" stroke-width="2" />
+  
+  
+  <path d="M2 16C2 8.26801 8.26801 2 16 2H884C891.732 2 898 8.26801 898 16V38H2V16Z" fill="#332C2A" />
+  <circle cx="24" cy="20" r="6" fill="#E07A5F" />
+  <circle cx="44" cy="20" r="6" fill="#F2CC8F" />
+  <circle cx="64" cy="20" r="6" fill="#81B29A" />
+  <text x="450" y="24" fill="#B8ADA8" font-family="monospace" font-size="12" text-anchor="middle">joyro-n@lofi-studio: ~/profile.sh</text>
+
+  
+  <line x1="40" y1="70" x2="860" y2="70" stroke="#3D3532" stroke-dasharray="4 4" />
+  <line x1="40" y1="215" x2="860" y2="215" stroke="#3D3532" stroke-dasharray="4 4" />
+
+  
+  <text x="45" y="60" fill="#81B29A" font-family="monospace" font-size="12" letter-spacing="2">● STUDIO SESSION // 01</text>
+  
+  <text x="45" y="122" fill="#F4F1DE" font-family="Georgia, serif" font-size="46" font-weight="bold" letter-spacing="1">Joycelyn N</text>
+  <rect x="45" y="136" width="260" height="3" rx="1.5" fill="url(#accentBar)" />
+
+  <text x="45" y="166" fill="#F2CC8F" font-family="monospace" font-size="14" font-weight="bold">Full-Stack • Mobile • Data Analyst • UI/UX</text>
+  <text x="45" y="192" fill="#C9BEB9" font-family="monospace" font-size="13">&gt; status: open_to_work &amp;&amp; building_uni_projects_</text>
+
+  
+  <g transform="translate(650, 62)">
+    <rect x="0" y="15" width="195" height="120" rx="12" fill="#332C2A" stroke="#F2CC8F" stroke-width="1.5" />
+    <rect x="15" y="28" width="165" height="65" rx="6" fill="#F4F1DE" />
+    <rect x="15" y="28" width="165" height="18" rx="4" fill="#E07A5F" />
+    <text x="97" y="40" fill="#231F20" font-family="monospace" font-size="10" font-weight="bold" text-anchor="middle">LO-FI DEV MIXTAPE</text>
+    
+    <circle cx="58" cy="68" r="14" fill="#231F20" stroke="#81B29A" stroke-width="2" />
+    <circle cx="58" cy="68" r="5" fill="#F4F1DE" />
+    <circle cx="137" cy="68" r="14" fill="#231F20" stroke="#81B29A" stroke-width="2" />
+    <circle cx="137" cy="68" r="5" fill="#F4F1DE" />
+    <rect x="78" y="61" width="39" height="14" rx="3" fill="#332C2A" />
+    
+    <polygon points="35,135 50,112 145,112 160,135" fill="#231F20" stroke="#4A403D" />
+    <text x="97" y="127" fill="#F2CC8F" font-family="monospace" font-size="9" text-anchor="middle">SIDE A • EFFICIENCY</text>
+  </g>
+
+  
+  <text x="45" y="238" fill="#81B29A" font-family="monospace" font-size="11">☕ BREWING: COFFEE + CODE</text>
+  <text x="855" y="238" fill="#B8ADA8" font-family="monospace" font-size="11" text-anchor="end">LANGS: EN / ID / ZH / HOKKIEN</text>
+</svg>
