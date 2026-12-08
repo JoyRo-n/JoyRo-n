@@ -2,7 +2,7 @@
 
 <!-- Header Banner -->
 <img src="./assets/banner.svg" alt="Joycelyn N Banner" width="100%" />
-
+<img src="https://komarev.com/ghpvc/?username=JoyRo-n&label=PROFILE+VIEWS&color=F2CC8F&style=for-the-badge&labelColor=231F20" alt="Profile Views"/>
 <br/><br/>
 
 <!-- Cozy Vintage Badges & Socials -->
