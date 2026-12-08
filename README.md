@@ -2,7 +2,7 @@
 
 <!-- Header Banner -->
 <img src="./assets/banner.svg" alt="Joycelyn N Banner" width="100%" />
-<img src="https://komarev.com/ghpvc/?username=JoyRo-n&label=PROFILE+VIEWS&color=F2CC8F&style=for-the-badge&labelColor=231F20" alt="Profile Views"/>
+
 <br/><br/>
 
 <!-- Cozy Vintage Badges & Socials -->
@@ -21,6 +21,14 @@
 
 ### `> whoami // ABOUT ME`
 
+```yaml
+name:          "Joycelyn N"
+roles:         ["Full-Stack Developer", "Mobile Developer", "Data Analyst", "UI/UX Designer"]
+mission:       "Making projects efficient — from backend logic to pixel-level UI"
+currently:     "Building university projects & leveling up in React"
+learning_now:  ["React", "Spoken & Written Languages 🌍"]
+vibe:          "Coffee addict ☕ • Curating the best playlists 🎧 • Vintage studio aesthetic"
+```
 <br/>
 
 <h3><code>&gt; ./skills --visual // TECH PROFICIENCY</code></h3>
