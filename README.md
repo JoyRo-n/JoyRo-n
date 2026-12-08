@@ -41,8 +41,6 @@ vibe:          "Coffee addict ☕ • Curating the best playlists 🎧 • Vinta
 
 <h3><code>&gt; ls ./toolbox // FRAMEWORKS &amp; TOOLS</code></h3>
 
-<h3><code>&gt; ls ./toolbox // FRAMEWORKS &amp; TOOLS</code></h3>
-
 <div align="center">
 
 ![Frameworks and Tools](./assets/toolbox.svg)
