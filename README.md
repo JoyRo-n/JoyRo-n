@@ -41,20 +41,12 @@ vibe:          "Coffee addict ☕ • Curating the best playlists 🎧 • Vinta
 
 <h3><code>&gt; ls ./toolbox // FRAMEWORKS &amp; TOOLS</code></h3>
 
+<h3><code>&gt; ls ./toolbox // FRAMEWORKS &amp; TOOLS</code></h3>
+
 <div align="center">
-  <img src="[https://img.shields.io/badge/Python-231F20?style=for-the-badge&logo=python&logoColor=F2CC8F](https://img.shields.io/badge/Python-231F20?style=for-the-badge&logo=python&logoColor=F2CC8F)" alt="Python"/>
-  <img src="[https://img.shields.io/badge/Laravel-231F20?style=for-the-badge&logo=laravel&logoColor=E07A5F](https://img.shields.io/badge/Laravel-231F20?style=for-the-badge&logo=laravel&logoColor=E07A5F)" alt="Laravel"/>
-  <img src="[https://img.shields.io/badge/C++-231F20?style=for-the-badge&logo=cplusplus&logoColor=81B29A](https://img.shields.io/badge/C++-231F20?style=for-the-badge&logo=cplusplus&logoColor=81B29A)" alt="C++"/>
-  <img src="[https://img.shields.io/badge/Java-231F20?style=for-the-badge&logo=openjdk&logoColor=F2CC8F](https://img.shields.io/badge/Java-231F20?style=for-the-badge&logo=openjdk&logoColor=F2CC8F)" alt="Java"/>
-  <img src="[https://img.shields.io/badge/SQL-231F20?style=for-the-badge&logo=mysql&logoColor=81B29A](https://img.shields.io/badge/SQL-231F20?style=for-the-badge&logo=mysql&logoColor=81B29A)" alt="SQL"/>
-  <img src="[https://img.shields.io/badge/React_(Learning)-231F20?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_(Learning)-231F20?style=for-the-badge&logo=react&logoColor=61DAFB)" alt="React"/>
-  <br/>
-  <img src="[https://img.shields.io/badge/Git-231F20?style=for-the-badge&logo=git&logoColor=E07A5F](https://img.shields.io/badge/Git-231F20?style=for-the-badge&logo=git&logoColor=E07A5F)" alt="Git"/>
-  <img src="[https://img.shields.io/badge/Linux-231F20?style=for-the-badge&logo=linux&logoColor=F2CC8F](https://img.shields.io/badge/Linux-231F20?style=for-the-badge&logo=linux&logoColor=F2CC8F)" alt="Linux"/>
-  <img src="[https://img.shields.io/badge/Android_Studio-231F20?style=for-the-badge&logo=androidstudio&logoColor=81B29A](https://img.shields.io/badge/Android_Studio-231F20?style=for-the-badge&logo=androidstudio&logoColor=81B29A)" alt="Android Studio"/>
-  <img src="[https://img.shields.io/badge/Beekeeper_Studio-231F20?style=for-the-badge&logo=databricks&logoColor=F2CC8F](https://img.shields.io/badge/Beekeeper_Studio-231F20?style=for-the-badge&logo=databricks&logoColor=F2CC8F)" alt="Beekeeper Studio"/>
-  <img src="[https://img.shields.io/badge/Figma-231F20?style=for-the-badge&logo=figma&logoColor=E07A5F](https://img.shields.io/badge/Figma-231F20?style=for-the-badge&logo=figma&logoColor=E07A5F)" alt="Figma"/>
-  <img src="[https://img.shields.io/badge/Canva-231F20?style=for-the-badge&logo=canva&logoColor=81B29A](https://img.shields.io/badge/Canva-231F20?style=for-the-badge&logo=canva&logoColor=81B29A)" alt="Canva"/>
+
+![Frameworks and Tools](./assets/toolbox.svg)
+
 </div>
 
 <br/>
